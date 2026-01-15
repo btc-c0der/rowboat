@@ -30,7 +30,7 @@
     "@mendable/firecrawl-js": "^1.0.3",
     "@modelcontextprotocol/sdk": "^1.7.0",
     "@primer/react": "^36.27.0",
-    "@qdrant/js-client-rest": "^1.13.0",
+    "@qdrant/js-client-rest": "^1.16.2",
     "ai": "^3.3.28",
     "cheerio": "^1.0.0",
     "class-variance-authority": "^0.7.1",
